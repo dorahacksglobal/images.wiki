@@ -1,3 +1,5 @@
+# 如何上传图片（或其他文件）
+
 ### 如何上传图片
 
 1. 进入 [dorahacksglobal/images](https://github.com/dorahacksglobal/images) 仓库，点击 `image` 文件夹：
