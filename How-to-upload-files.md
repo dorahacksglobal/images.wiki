@@ -10,7 +10,7 @@
 
 <figure><img src="https://dorahacksglobal.github.io/images/wiki-assets/upload-assets-2.png" width=600></figure>
 
-3. 选择并上传本地的图片文件（[注意文件命名](https://github.com/dorahacksglobal/images/wiki/How-to-upload-files#注意)），点击页面下方 `Commit changes` 按钮（上方选项保持默认状态：Commit directly …）：
+3. 选择并上传本地的图片文件（[注意文件命名](https://github.com/dorahacksglobal/images/wiki/How-to-upload-files#注意)），点击页面下方 `Commit changes` 按钮（上方输入框可选填，选项保持默认的「Commit directly …」）：
 
 <figure><img src="https://dorahacksglobal.github.io/images/wiki-assets/upload-assets-3.png" width=600></figure>
 
