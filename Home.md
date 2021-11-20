@@ -1,1 +1,3 @@
-Welcome to the images wiki!
+### 目录
+
+- [如何上传图片（或其他文件）]()
