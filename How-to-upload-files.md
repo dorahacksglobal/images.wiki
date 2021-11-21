@@ -37,5 +37,5 @@
 + 上传文件前，在本地将文件名修改成合适的状态。
   - 为文件起一个简洁但语义明确的名称，尽量只用拉丁字母和数字；
   - 文件命名格式建议为 `yyyymmdd-my-file-title.ext`（字母全小写）；
-  - 例如：文章发布于 2011 年 10 月 17 日，图片名为「Hackathon DAO」，图片格式为 PNG，则文件名为 `20111017-hackathon-dao.png`，上传成功后图片地址即为：<https://dorahacksglobal.github.io/images/image/20111017-hackathon-dao.png>。
+  - 例如：文章发布于 2021 年 10 月 17 日，图片名为「Hackathon DAO」，图片格式为 PNG，则文件名为 `20211017-hackathon-dao.png`，上传成功后图片地址即为：<https://dorahacksglobal.github.io/images/image/20211017-hackathon-dao.png>。
 + 同一文件夹内，请避免上传文件名完全相同的文件。
